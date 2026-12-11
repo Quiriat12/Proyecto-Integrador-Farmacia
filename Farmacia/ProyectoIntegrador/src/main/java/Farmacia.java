@@ -6,8 +6,8 @@ public class Farmacia {
     static Scanner teclado = new Scanner(System.in);
 
     static final int MAX = 1000;
-    static final String USUARIO = "admin";
-    static final String CONTRASENA = "farmacia123";
+    static final String USUARIO = "Empleado";
+    static final String CONTRASENA = "empleado123";
     static final String[] DIAS = {"Lunes", "Martes", "Miercoles", "Jueves", "Viernes", "Sabado", "Domingo"};
 
     public static double redondear(double numero) {
